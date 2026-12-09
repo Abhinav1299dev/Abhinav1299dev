@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Abhinav Yadav, Software Engineer: AI systems, full-stack platforms and cloud">
 <defs>
   <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
-  <radialGradient id="glow" cx="0.787" cy="0.476" r=".42"><stop offset="0" stop-color="#58a6ff" stop-opacity=".22"/><stop offset=".5" stop-color="#58a6ff" stop-opacity=".05"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
-  <radialGradient id="core" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#cae8ff"/><stop offset=".35" stop-color="#58a6ff"/><stop offset="1" stop-color="#0c2d6b"/></radialGradient>
+  <radialGradient id="glow" cx="0.787" cy="0.476" r=".42"><stop offset="0" stop-color="#3fb950" stop-opacity=".22"/><stop offset=".5" stop-color="#3fb950" stop-opacity=".05"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+  <radialGradient id="core" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#aff5b4"/><stop offset=".35" stop-color="#3fb950"/><stop offset="1" stop-color="#033a16"/></radialGradient>
   <linearGradient id="floorFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
   <mask id="floorMask"><rect y="300" width="1200" height="120" fill="url(#floorFade)"/></mask>
   <linearGradient id="shine" x1="0" x2="1">
-    <stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".5" stop-color="#58a6ff"/><stop offset=".58" stop-color="#fff"/><stop offset="1" stop-color="#fff"/>
+    <stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".5" stop-color="#3fb950"/><stop offset=".58" stop-color="#fff"/><stop offset="1" stop-color="#fff"/>
     <animateTransform attributeName="gradientTransform" type="translate" values="-1.2 0;1.2 0" dur="6s" repeatCount="indefinite"/>
   </linearGradient>
-  <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset="1" stop-color="#58a6ff" stop-opacity=".16"/></linearGradient>
+  <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb950" stop-opacity="0"/><stop offset="1" stop-color="#3fb950" stop-opacity=".16"/></linearGradient>
   <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
 </defs>
 <style>
@@ -28,7 +28,7 @@
 
 <rect width="1200" height="420" fill="#0d1117"/>
 <rect width="1200" height="420" fill="url(#grid)"/>
-<g stroke="#58a6ff" stroke-opacity=".22" mask="url(#floorMask)">
+<g stroke="#3fb950" stroke-opacity=".22" mask="url(#floorMask)">
     <line x1="488" y1="300" x2="-730" y2="420"/>
     <line x1="496" y1="300" x2="-635" y2="420"/>
     <line x1="504" y1="300" x2="-540" y2="420"/>
@@ -67,78 +67,78 @@
     <line x1="0" y1="420.0" x2="1200" y2="420.0"/>
 </g>
 <g>
-<g class="col" opacity="0.37" style="animation-duration:7.8s;animation-delay:-7.2s"><text class="glyph" y="0"><tspan x="700" dy="19" fill="#58a6ff" fill-opacity="0.25">#</tspan><tspan x="700" dy="19" fill="#58a6ff" fill-opacity="0.32">キ</tspan><tspan x="700" dy="19" fill="#58a6ff" fill-opacity="0.38">コ</tspan><tspan x="700" dy="19" fill="#58a6ff" fill-opacity="0.45">]</tspan><tspan x="700" dy="19" fill="#58a6ff" fill-opacity="0.52">[</tspan><tspan x="700" dy="19" fill="#58a6ff" fill-opacity="0.58">::</tspan><tspan x="700" dy="19" fill="#58a6ff" fill-opacity="0.65">)</tspan><tspan x="700" dy="19" fill="#58a6ff" fill-opacity="0.72">=</tspan><tspan x="700" dy="19" fill="#cae8ff" fill-opacity="1.00">[</tspan></text></g>
-<g class="col" opacity="0.38" style="animation-duration:9.2s;animation-delay:-4.1s"><text class="glyph" y="0"><tspan x="752" dy="19" fill="#58a6ff" fill-opacity="0.25">AI</tspan><tspan x="752" dy="19" fill="#58a6ff" fill-opacity="0.31">AI</tspan><tspan x="752" dy="19" fill="#58a6ff" fill-opacity="0.37">ス</tspan><tspan x="752" dy="19" fill="#58a6ff" fill-opacity="0.43">)</tspan><tspan x="752" dy="19" fill="#58a6ff" fill-opacity="0.49">fn</tspan><tspan x="752" dy="19" fill="#58a6ff" fill-opacity="0.55">ウ</tspan><tspan x="752" dy="19" fill="#58a6ff" fill-opacity="0.61">ウ</tspan><tspan x="752" dy="19" fill="#58a6ff" fill-opacity="0.67">#</tspan><tspan x="752" dy="19" fill="#58a6ff" fill-opacity="0.73">カ</tspan><tspan x="752" dy="19" fill="#cae8ff" fill-opacity="1.00">1</tspan></text></g>
-<g class="col" opacity="0.25" style="animation-duration:11.8s;animation-delay:-4.1s"><text class="glyph" y="0"><tspan x="804" dy="19" fill="#58a6ff" fill-opacity="0.25">ス</tspan><tspan x="804" dy="19" fill="#58a6ff" fill-opacity="0.31">ウ</tspan><tspan x="804" dy="19" fill="#58a6ff" fill-opacity="0.37">#</tspan><tspan x="804" dy="19" fill="#58a6ff" fill-opacity="0.43">ソ</tspan><tspan x="804" dy="19" fill="#58a6ff" fill-opacity="0.49">ア</tspan><tspan x="804" dy="19" fill="#58a6ff" fill-opacity="0.55">/</tspan><tspan x="804" dy="19" fill="#58a6ff" fill-opacity="0.61">]</tspan><tspan x="804" dy="19" fill="#58a6ff" fill-opacity="0.67">(</tspan><tspan x="804" dy="19" fill="#58a6ff" fill-opacity="0.73">ス</tspan><tspan x="804" dy="19" fill="#cae8ff" fill-opacity="1.00">/</tspan></text></g>
-<g class="col" opacity="0.39" style="animation-duration:10.4s;animation-delay:-8.9s"><text class="glyph" y="0"><tspan x="864" dy="19" fill="#58a6ff" fill-opacity="0.25">セ</tspan><tspan x="864" dy="19" fill="#58a6ff" fill-opacity="0.30">ウ</tspan><tspan x="864" dy="19" fill="#58a6ff" fill-opacity="0.36">=</tspan><tspan x="864" dy="19" fill="#58a6ff" fill-opacity="0.41">::</tspan><tspan x="864" dy="19" fill="#58a6ff" fill-opacity="0.47">(</tspan><tspan x="864" dy="19" fill="#58a6ff" fill-opacity="0.52">}</tspan><tspan x="864" dy="19" fill="#58a6ff" fill-opacity="0.58">カ</tspan><tspan x="864" dy="19" fill="#58a6ff" fill-opacity="0.63">コ</tspan><tspan x="864" dy="19" fill="#58a6ff" fill-opacity="0.69">}</tspan><tspan x="864" dy="19" fill="#58a6ff" fill-opacity="0.74">{</tspan><tspan x="864" dy="19" fill="#cae8ff" fill-opacity="1.00">λ</tspan></text></g>
-<g class="col" opacity="0.27" style="animation-duration:11.6s;animation-delay:-10.4s"><text class="glyph" y="0"><tspan x="924" dy="19" fill="#58a6ff" fill-opacity="0.25">0x</tspan><tspan x="924" dy="19" fill="#58a6ff" fill-opacity="0.31">ス</tspan><tspan x="924" dy="19" fill="#58a6ff" fill-opacity="0.37">ア</tspan><tspan x="924" dy="19" fill="#58a6ff" fill-opacity="0.43">カ</tspan><tspan x="924" dy="19" fill="#58a6ff" fill-opacity="0.49">;</tspan><tspan x="924" dy="19" fill="#58a6ff" fill-opacity="0.55">キ</tspan><tspan x="924" dy="19" fill="#58a6ff" fill-opacity="0.61">シ</tspan><tspan x="924" dy="19" fill="#58a6ff" fill-opacity="0.67">ア</tspan><tspan x="924" dy="19" fill="#58a6ff" fill-opacity="0.73">ク</tspan><tspan x="924" dy="19" fill="#cae8ff" fill-opacity="1.00">[</tspan></text></g>
-<g class="col" opacity="0.40" style="animation-duration:8.6s;animation-delay:-3.3s"><text class="glyph" y="0"><tspan x="968" dy="19" fill="#58a6ff" fill-opacity="0.25">AI</tspan><tspan x="968" dy="19" fill="#58a6ff" fill-opacity="0.30">fn</tspan><tspan x="968" dy="19" fill="#58a6ff" fill-opacity="0.36">[</tspan><tspan x="968" dy="19" fill="#58a6ff" fill-opacity="0.41">ク</tspan><tspan x="968" dy="19" fill="#58a6ff" fill-opacity="0.47">#</tspan><tspan x="968" dy="19" fill="#58a6ff" fill-opacity="0.52">(</tspan><tspan x="968" dy="19" fill="#58a6ff" fill-opacity="0.58">シ</tspan><tspan x="968" dy="19" fill="#58a6ff" fill-opacity="0.63">∆</tspan><tspan x="968" dy="19" fill="#58a6ff" fill-opacity="0.69">エ</tspan><tspan x="968" dy="19" fill="#58a6ff" fill-opacity="0.74">]</tspan><tspan x="968" dy="19" fill="#cae8ff" fill-opacity="1.00">シ</tspan></text></g>
-<g class="col" opacity="0.29" style="animation-duration:8.4s;animation-delay:-7.6s"><text class="glyph" y="0"><tspan x="1028" dy="19" fill="#58a6ff" fill-opacity="0.25">カ</tspan><tspan x="1028" dy="19" fill="#58a6ff" fill-opacity="0.31">ケ</tspan><tspan x="1028" dy="19" fill="#58a6ff" fill-opacity="0.37">キ</tspan><tspan x="1028" dy="19" fill="#58a6ff" fill-opacity="0.43">$</tspan><tspan x="1028" dy="19" fill="#58a6ff" fill-opacity="0.49">ケ</tspan><tspan x="1028" dy="19" fill="#58a6ff" fill-opacity="0.55">/</tspan><tspan x="1028" dy="19" fill="#58a6ff" fill-opacity="0.61">シ</tspan><tspan x="1028" dy="19" fill="#58a6ff" fill-opacity="0.67">シ</tspan><tspan x="1028" dy="19" fill="#58a6ff" fill-opacity="0.73">=</tspan><tspan x="1028" dy="19" fill="#cae8ff" fill-opacity="1.00">ア</tspan></text></g>
-<g class="col" opacity="0.24" style="animation-duration:8.2s;animation-delay:-6.0s"><text class="glyph" y="0"><tspan x="1080" dy="19" fill="#58a6ff" fill-opacity="0.25">ア</tspan><tspan x="1080" dy="19" fill="#58a6ff" fill-opacity="0.33">#</tspan><tspan x="1080" dy="19" fill="#58a6ff" fill-opacity="0.40">(</tspan><tspan x="1080" dy="19" fill="#58a6ff" fill-opacity="0.47">∆</tspan><tspan x="1080" dy="19" fill="#58a6ff" fill-opacity="0.55">ク</tspan><tspan x="1080" dy="19" fill="#58a6ff" fill-opacity="0.62">エ</tspan><tspan x="1080" dy="19" fill="#58a6ff" fill-opacity="0.70">=</tspan><tspan x="1080" dy="19" fill="#cae8ff" fill-opacity="1.00">ク</tspan></text></g>
-<g class="col" opacity="0.27" style="animation-duration:10.8s;animation-delay:-4.5s"><text class="glyph" y="0"><tspan x="1124" dy="19" fill="#58a6ff" fill-opacity="0.25">0x</tspan><tspan x="1124" dy="19" fill="#58a6ff" fill-opacity="0.32">エ</tspan><tspan x="1124" dy="19" fill="#58a6ff" fill-opacity="0.38">::</tspan><tspan x="1124" dy="19" fill="#58a6ff" fill-opacity="0.45">ア</tspan><tspan x="1124" dy="19" fill="#58a6ff" fill-opacity="0.52">[</tspan><tspan x="1124" dy="19" fill="#58a6ff" fill-opacity="0.58">コ</tspan><tspan x="1124" dy="19" fill="#58a6ff" fill-opacity="0.65">0</tspan><tspan x="1124" dy="19" fill="#58a6ff" fill-opacity="0.72">AI</tspan><tspan x="1124" dy="19" fill="#cae8ff" fill-opacity="1.00">イ</tspan></text></g>
-<g class="col" opacity="0.39" style="animation-duration:6.5s;animation-delay:-5.6s"><text class="glyph" y="0"><tspan x="1168" dy="19" fill="#58a6ff" fill-opacity="0.25">コ</tspan><tspan x="1168" dy="19" fill="#58a6ff" fill-opacity="0.34">{</tspan><tspan x="1168" dy="19" fill="#58a6ff" fill-opacity="0.42">0x</tspan><tspan x="1168" dy="19" fill="#58a6ff" fill-opacity="0.51">シ</tspan><tspan x="1168" dy="19" fill="#58a6ff" fill-opacity="0.59">セ</tspan><tspan x="1168" dy="19" fill="#58a6ff" fill-opacity="0.68">ケ</tspan><tspan x="1168" dy="19" fill="#cae8ff" fill-opacity="1.00">ス</tspan></text></g>
+<g class="col" opacity="0.37" style="animation-duration:7.8s;animation-delay:-7.2s"><text class="glyph" y="0"><tspan x="700" dy="19" fill="#3fb950" fill-opacity="0.25">#</tspan><tspan x="700" dy="19" fill="#3fb950" fill-opacity="0.32">キ</tspan><tspan x="700" dy="19" fill="#3fb950" fill-opacity="0.38">コ</tspan><tspan x="700" dy="19" fill="#3fb950" fill-opacity="0.45">]</tspan><tspan x="700" dy="19" fill="#3fb950" fill-opacity="0.52">[</tspan><tspan x="700" dy="19" fill="#3fb950" fill-opacity="0.58">::</tspan><tspan x="700" dy="19" fill="#3fb950" fill-opacity="0.65">)</tspan><tspan x="700" dy="19" fill="#3fb950" fill-opacity="0.72">=</tspan><tspan x="700" dy="19" fill="#aff5b4" fill-opacity="1.00">[</tspan></text></g>
+<g class="col" opacity="0.38" style="animation-duration:9.2s;animation-delay:-4.1s"><text class="glyph" y="0"><tspan x="752" dy="19" fill="#3fb950" fill-opacity="0.25">AI</tspan><tspan x="752" dy="19" fill="#3fb950" fill-opacity="0.31">AI</tspan><tspan x="752" dy="19" fill="#3fb950" fill-opacity="0.37">ス</tspan><tspan x="752" dy="19" fill="#3fb950" fill-opacity="0.43">)</tspan><tspan x="752" dy="19" fill="#3fb950" fill-opacity="0.49">fn</tspan><tspan x="752" dy="19" fill="#3fb950" fill-opacity="0.55">ウ</tspan><tspan x="752" dy="19" fill="#3fb950" fill-opacity="0.61">ウ</tspan><tspan x="752" dy="19" fill="#3fb950" fill-opacity="0.67">#</tspan><tspan x="752" dy="19" fill="#3fb950" fill-opacity="0.73">カ</tspan><tspan x="752" dy="19" fill="#aff5b4" fill-opacity="1.00">1</tspan></text></g>
+<g class="col" opacity="0.25" style="animation-duration:11.8s;animation-delay:-4.1s"><text class="glyph" y="0"><tspan x="804" dy="19" fill="#3fb950" fill-opacity="0.25">ス</tspan><tspan x="804" dy="19" fill="#3fb950" fill-opacity="0.31">ウ</tspan><tspan x="804" dy="19" fill="#3fb950" fill-opacity="0.37">#</tspan><tspan x="804" dy="19" fill="#3fb950" fill-opacity="0.43">ソ</tspan><tspan x="804" dy="19" fill="#3fb950" fill-opacity="0.49">ア</tspan><tspan x="804" dy="19" fill="#3fb950" fill-opacity="0.55">/</tspan><tspan x="804" dy="19" fill="#3fb950" fill-opacity="0.61">]</tspan><tspan x="804" dy="19" fill="#3fb950" fill-opacity="0.67">(</tspan><tspan x="804" dy="19" fill="#3fb950" fill-opacity="0.73">ス</tspan><tspan x="804" dy="19" fill="#aff5b4" fill-opacity="1.00">/</tspan></text></g>
+<g class="col" opacity="0.39" style="animation-duration:10.4s;animation-delay:-8.9s"><text class="glyph" y="0"><tspan x="864" dy="19" fill="#3fb950" fill-opacity="0.25">セ</tspan><tspan x="864" dy="19" fill="#3fb950" fill-opacity="0.30">ウ</tspan><tspan x="864" dy="19" fill="#3fb950" fill-opacity="0.36">=</tspan><tspan x="864" dy="19" fill="#3fb950" fill-opacity="0.41">::</tspan><tspan x="864" dy="19" fill="#3fb950" fill-opacity="0.47">(</tspan><tspan x="864" dy="19" fill="#3fb950" fill-opacity="0.52">}</tspan><tspan x="864" dy="19" fill="#3fb950" fill-opacity="0.58">カ</tspan><tspan x="864" dy="19" fill="#3fb950" fill-opacity="0.63">コ</tspan><tspan x="864" dy="19" fill="#3fb950" fill-opacity="0.69">}</tspan><tspan x="864" dy="19" fill="#3fb950" fill-opacity="0.74">{</tspan><tspan x="864" dy="19" fill="#aff5b4" fill-opacity="1.00">λ</tspan></text></g>
+<g class="col" opacity="0.27" style="animation-duration:11.6s;animation-delay:-10.4s"><text class="glyph" y="0"><tspan x="924" dy="19" fill="#3fb950" fill-opacity="0.25">0x</tspan><tspan x="924" dy="19" fill="#3fb950" fill-opacity="0.31">ス</tspan><tspan x="924" dy="19" fill="#3fb950" fill-opacity="0.37">ア</tspan><tspan x="924" dy="19" fill="#3fb950" fill-opacity="0.43">カ</tspan><tspan x="924" dy="19" fill="#3fb950" fill-opacity="0.49">;</tspan><tspan x="924" dy="19" fill="#3fb950" fill-opacity="0.55">キ</tspan><tspan x="924" dy="19" fill="#3fb950" fill-opacity="0.61">シ</tspan><tspan x="924" dy="19" fill="#3fb950" fill-opacity="0.67">ア</tspan><tspan x="924" dy="19" fill="#3fb950" fill-opacity="0.73">ク</tspan><tspan x="924" dy="19" fill="#aff5b4" fill-opacity="1.00">[</tspan></text></g>
+<g class="col" opacity="0.40" style="animation-duration:8.6s;animation-delay:-3.3s"><text class="glyph" y="0"><tspan x="968" dy="19" fill="#3fb950" fill-opacity="0.25">AI</tspan><tspan x="968" dy="19" fill="#3fb950" fill-opacity="0.30">fn</tspan><tspan x="968" dy="19" fill="#3fb950" fill-opacity="0.36">[</tspan><tspan x="968" dy="19" fill="#3fb950" fill-opacity="0.41">ク</tspan><tspan x="968" dy="19" fill="#3fb950" fill-opacity="0.47">#</tspan><tspan x="968" dy="19" fill="#3fb950" fill-opacity="0.52">(</tspan><tspan x="968" dy="19" fill="#3fb950" fill-opacity="0.58">シ</tspan><tspan x="968" dy="19" fill="#3fb950" fill-opacity="0.63">∆</tspan><tspan x="968" dy="19" fill="#3fb950" fill-opacity="0.69">エ</tspan><tspan x="968" dy="19" fill="#3fb950" fill-opacity="0.74">]</tspan><tspan x="968" dy="19" fill="#aff5b4" fill-opacity="1.00">シ</tspan></text></g>
+<g class="col" opacity="0.29" style="animation-duration:8.4s;animation-delay:-7.6s"><text class="glyph" y="0"><tspan x="1028" dy="19" fill="#3fb950" fill-opacity="0.25">カ</tspan><tspan x="1028" dy="19" fill="#3fb950" fill-opacity="0.31">ケ</tspan><tspan x="1028" dy="19" fill="#3fb950" fill-opacity="0.37">キ</tspan><tspan x="1028" dy="19" fill="#3fb950" fill-opacity="0.43">$</tspan><tspan x="1028" dy="19" fill="#3fb950" fill-opacity="0.49">ケ</tspan><tspan x="1028" dy="19" fill="#3fb950" fill-opacity="0.55">/</tspan><tspan x="1028" dy="19" fill="#3fb950" fill-opacity="0.61">シ</tspan><tspan x="1028" dy="19" fill="#3fb950" fill-opacity="0.67">シ</tspan><tspan x="1028" dy="19" fill="#3fb950" fill-opacity="0.73">=</tspan><tspan x="1028" dy="19" fill="#aff5b4" fill-opacity="1.00">ア</tspan></text></g>
+<g class="col" opacity="0.24" style="animation-duration:8.2s;animation-delay:-6.0s"><text class="glyph" y="0"><tspan x="1080" dy="19" fill="#3fb950" fill-opacity="0.25">ア</tspan><tspan x="1080" dy="19" fill="#3fb950" fill-opacity="0.33">#</tspan><tspan x="1080" dy="19" fill="#3fb950" fill-opacity="0.40">(</tspan><tspan x="1080" dy="19" fill="#3fb950" fill-opacity="0.47">∆</tspan><tspan x="1080" dy="19" fill="#3fb950" fill-opacity="0.55">ク</tspan><tspan x="1080" dy="19" fill="#3fb950" fill-opacity="0.62">エ</tspan><tspan x="1080" dy="19" fill="#3fb950" fill-opacity="0.70">=</tspan><tspan x="1080" dy="19" fill="#aff5b4" fill-opacity="1.00">ク</tspan></text></g>
+<g class="col" opacity="0.27" style="animation-duration:10.8s;animation-delay:-4.5s"><text class="glyph" y="0"><tspan x="1124" dy="19" fill="#3fb950" fill-opacity="0.25">0x</tspan><tspan x="1124" dy="19" fill="#3fb950" fill-opacity="0.32">エ</tspan><tspan x="1124" dy="19" fill="#3fb950" fill-opacity="0.38">::</tspan><tspan x="1124" dy="19" fill="#3fb950" fill-opacity="0.45">ア</tspan><tspan x="1124" dy="19" fill="#3fb950" fill-opacity="0.52">[</tspan><tspan x="1124" dy="19" fill="#3fb950" fill-opacity="0.58">コ</tspan><tspan x="1124" dy="19" fill="#3fb950" fill-opacity="0.65">0</tspan><tspan x="1124" dy="19" fill="#3fb950" fill-opacity="0.72">AI</tspan><tspan x="1124" dy="19" fill="#aff5b4" fill-opacity="1.00">イ</tspan></text></g>
+<g class="col" opacity="0.39" style="animation-duration:6.5s;animation-delay:-5.6s"><text class="glyph" y="0"><tspan x="1168" dy="19" fill="#3fb950" fill-opacity="0.25">コ</tspan><tspan x="1168" dy="19" fill="#3fb950" fill-opacity="0.34">{</tspan><tspan x="1168" dy="19" fill="#3fb950" fill-opacity="0.42">0x</tspan><tspan x="1168" dy="19" fill="#3fb950" fill-opacity="0.51">シ</tspan><tspan x="1168" dy="19" fill="#3fb950" fill-opacity="0.59">セ</tspan><tspan x="1168" dy="19" fill="#3fb950" fill-opacity="0.68">ケ</tspan><tspan x="1168" dy="19" fill="#aff5b4" fill-opacity="1.00">ス</tspan></text></g>
 </g>
 <rect width="1200" height="420" fill="url(#glow)"/>
 
 <!-- holo core -->
 <g>
   <g transform="translate(945 200) rotate(-14)">
-    <ellipse rx="215" ry="64" fill="none" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="2 10">
+    <ellipse rx="215" ry="64" fill="none" stroke="#3fb950" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="2 10">
       <animate attributeName="stroke-dashoffset" from="0" to="400" dur="38s" repeatCount="indefinite"/>
     </ellipse>
   </g>
   <g transform="translate(945 200) rotate(22)">
-    <ellipse rx="175" ry="120" fill="none" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="80 14 4 14">
+    <ellipse rx="175" ry="120" fill="none" stroke="#3fb950" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="80 14 4 14">
       <animate attributeName="stroke-dashoffset" from="0" to="-400" dur="52s" repeatCount="indefinite"/>
     </ellipse>
   </g>
   <g transform="translate(945 200) rotate(0)">
-    <ellipse rx="120" ry="120" fill="none" stroke="#58a6ff" stroke-opacity="0.6" stroke-width="1.4" stroke-dasharray="1 7">
+    <ellipse rx="120" ry="120" fill="none" stroke="#3fb950" stroke-opacity="0.6" stroke-width="1.4" stroke-dasharray="1 7">
       <animate attributeName="stroke-dashoffset" from="0" to="400" dur="26s" repeatCount="indefinite"/>
     </ellipse>
   </g>
-  <circle cx="945" cy="200" r="46" fill="#58a6ff" opacity=".35" filter="url(#soft)"></circle>
+  <circle cx="945" cy="200" r="46" fill="#3fb950" opacity=".35" filter="url(#soft)"></circle>
   <circle cx="945" cy="200" r="34" fill="url(#core)"/>
   <text x="945" y="208" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#0d1117" letter-spacing="-1">AY</text>
   <g transform="translate(945 200) rotate(-14)">
     <g>
       <animateMotion dur="40s" repeatCount="indefinite" begin="0.00s" path="M-215 0a215 64 0 1 0 430 0a215 64 0 1 0 -430 0"/>
-      <rect x="-23.8" y="-12" width="47.6" height="24" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-opacity=".55"/>
+      <rect x="-23.8" y="-12" width="47.6" height="24" rx="12" fill="#0d1117" stroke="#3fb950" stroke-opacity=".55"/>
       <text x="0" y="4.5" text-anchor="middle" class="chip">LLMs</text>
     </g>
     <g>
       <animateMotion dur="40s" repeatCount="indefinite" begin="-5.00s" path="M-215 0a215 64 0 1 0 430 0a215 64 0 1 0 -430 0"/>
-      <rect x="-19.6" y="-12" width="39.2" height="24" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-opacity=".55"/>
+      <rect x="-19.6" y="-12" width="39.2" height="24" rx="12" fill="#0d1117" stroke="#3fb950" stroke-opacity=".55"/>
       <text x="0" y="4.5" text-anchor="middle" class="chip">RAG</text>
     </g>
     <g>
       <animateMotion dur="40s" repeatCount="indefinite" begin="-10.00s" path="M-215 0a215 64 0 1 0 430 0a215 64 0 1 0 -430 0"/>
-      <rect x="-32.2" y="-12" width="64.4" height="24" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-opacity=".55"/>
+      <rect x="-32.2" y="-12" width="64.4" height="24" rx="12" fill="#0d1117" stroke="#3fb950" stroke-opacity=".55"/>
       <text x="0" y="4.5" text-anchor="middle" class="chip">Python</text>
     </g>
     <g>
       <animateMotion dur="40s" repeatCount="indefinite" begin="-15.00s" path="M-215 0a215 64 0 1 0 430 0a215 64 0 1 0 -430 0"/>
-      <rect x="-49.0" y="-12" width="98.0" height="24" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-opacity=".55"/>
+      <rect x="-49.0" y="-12" width="98.0" height="24" rx="12" fill="#0d1117" stroke="#3fb950" stroke-opacity=".55"/>
       <text x="0" y="4.5" text-anchor="middle" class="chip">TypeScript</text>
     </g>
     <g>
       <animateMotion dur="40s" repeatCount="indefinite" begin="-20.00s" path="M-215 0a215 64 0 1 0 430 0a215 64 0 1 0 -430 0"/>
-      <rect x="-28.0" y="-12" width="56.0" height="24" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-opacity=".55"/>
+      <rect x="-28.0" y="-12" width="56.0" height="24" rx="12" fill="#0d1117" stroke="#3fb950" stroke-opacity=".55"/>
       <text x="0" y="4.5" text-anchor="middle" class="chip">React</text>
     </g>
     <g>
       <animateMotion dur="40s" repeatCount="indefinite" begin="-25.00s" path="M-215 0a215 64 0 1 0 430 0a215 64 0 1 0 -430 0"/>
-      <rect x="-19.6" y="-12" width="39.2" height="24" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-opacity=".55"/>
+      <rect x="-19.6" y="-12" width="39.2" height="24" rx="12" fill="#0d1117" stroke="#3fb950" stroke-opacity=".55"/>
       <text x="0" y="4.5" text-anchor="middle" class="chip">AWS</text>
     </g>
     <g>
       <animateMotion dur="40s" repeatCount="indefinite" begin="-30.00s" path="M-215 0a215 64 0 1 0 430 0a215 64 0 1 0 -430 0"/>
-      <rect x="-32.2" y="-12" width="64.4" height="24" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-opacity=".55"/>
+      <rect x="-32.2" y="-12" width="64.4" height="24" rx="12" fill="#0d1117" stroke="#3fb950" stroke-opacity=".55"/>
       <text x="0" y="4.5" text-anchor="middle" class="chip">Docker</text>
     </g>
     <g>
       <animateMotion dur="40s" repeatCount="indefinite" begin="-35.00s" path="M-215 0a215 64 0 1 0 430 0a215 64 0 1 0 -430 0"/>
-      <rect x="-40.6" y="-12" width="81.2" height="24" rx="12" fill="#0d1117" stroke="#58a6ff" stroke-opacity=".55"/>
+      <rect x="-40.6" y="-12" width="81.2" height="24" rx="12" fill="#0d1117" stroke="#3fb950" stroke-opacity=".55"/>
       <text x="0" y="4.5" text-anchor="middle" class="chip">Postgres</text>
     </g>
   </g>
@@ -148,26 +148,26 @@
 
 <!-- copy -->
 <g class="in" style="animation-delay:.1s">
-  <text x="64" y="92" class="lbl"><tspan fill="#58a6ff">SYS://PROFILE</tspan>  ·  0x01  ·  SOFTWARE ENGINEER</text>
+  <text x="64" y="92" class="lbl"><tspan fill="#3fb950">SYS://PROFILE</tspan>  ·  0x01  ·  SOFTWARE ENGINEER</text>
 </g>
 <g class="in" style="animation-delay:.25s">
-  <text x="54" y="228" class="sans" font-size="128" font-weight="800" letter-spacing="-6" fill="url(#shine)">AVINAV<tspan fill="#58a6ff">.</tspan></text>
+  <text x="54" y="228" class="sans" font-size="128" font-weight="800" letter-spacing="-6" fill="url(#shine)">AVINAV<tspan fill="#3fb950">.</tspan></text>
 </g>
 <g class="in" style="animation-delay:.5s">
   <text x="64" y="284" class="mono" font-size="16" fill="#c9d1d9">AI systems  ·  Full-stack platforms  ·  Cloud infrastructure</text>
 </g>
 <g class="in" style="animation-delay:.7s">
-  <rect x="64" y="318" width="232" height="30" rx="15" fill="#58a6ff" fill-opacity=".08" stroke="#58a6ff" stroke-opacity=".5"/>
-  <circle cx="84" cy="333" r="4" fill="#58a6ff" class="blink"/>
-  <text x="98" y="337.5" class="mono" font-size="12" fill="#58a6ff" letter-spacing=".08em">abhinavyadav.com.np</text>
+  <rect x="64" y="318" width="232" height="30" rx="15" fill="#3fb950" fill-opacity=".08" stroke="#3fb950" stroke-opacity=".5"/>
+  <circle cx="84" cy="333" r="4" fill="#3fb950" class="blink"/>
+  <text x="98" y="337.5" class="mono" font-size="12" fill="#3fb950" letter-spacing=".08em">abhinavyadav.com.np</text>
   <text x="318" y="337.5" class="lbl" font-size="11">27.72°N 85.32°E  →  18.52°N 73.86°E</text>
 </g>
 
 <!-- HUD -->
-<g stroke="#58a6ff" stroke-opacity="0.9" stroke-width="2" fill="none">
+<g stroke="#3fb950" stroke-opacity="0.9" stroke-width="2" fill="none">
   <path d="M14 36V14H36"/><path d="M1164 14H1186V36"/>
   <path d="M14 384V406H36"/><path d="M1164 406H1186V384"/>
 </g>
-<text x="1160" y="44" text-anchor="end" class="lbl" font-size="11"><tspan fill="#58a6ff" class="blink">●</tspan>  SYSTEMS NOMINAL</text>
+<text x="1160" y="44" text-anchor="end" class="lbl" font-size="11"><tspan fill="#3fb950" class="blink">●</tspan>  SYSTEMS NOMINAL</text>
 <text x="1160" y="386" text-anchor="end" class="lbl" font-size="11">KATHMANDU → PUNE</text>
 </svg>
