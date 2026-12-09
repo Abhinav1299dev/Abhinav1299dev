@@ -31,7 +31,7 @@ I'm a **Software Engineer** who builds AI-powered products end-to-end, from the 
 
 ## `$ cat highlights.log`
 
-<img src="./media/highlights.svg" width="100%" alt="Highlights: Smart India Hackathon 2025 finalist, merit scholarship, research paper under review, 161 tests on capstone. Open to software engineering roles in the US, Europe and remote.">
+<img src="./media/highlights.svg" width="100%" alt="Highlights: Smart India Hackathon 2025, merit scholarship, research paper under review, 161 tests on capstone. Open to software engineering roles in the US, Europe and remote.">
 
 <img src="./media/divider.svg" width="100%" alt="">
 
@@ -105,7 +105,7 @@ Benchmarks independent NLP models across diverse corpora behind one Gradio inter
 
 ### 🎯 InternSetu: AI Internship Platform
 `Node.js` `PostgreSQL` `OpenAI API`<br>
-AI-powered matching between candidates and internships. 🏅 **Smart India Hackathon 2025 finalist.**
+AI-powered matching between candidates and internships. 🏅 **Smart India Hackathon 2025.**
 
 </td>
 <td width="50%" valign="top">

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Highlights: Smart India Hackathon 2025 finalist, merit scholarship, research paper under review, 161 tests on capstone. Open to software engineering roles in the US, Europe and remote.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Highlights: Smart India Hackathon 2025, merit scholarship, research paper under review, 161 tests on capstone. Open to software engineering roles in the US, Europe and remote.">
 <defs>
   <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
   <radialGradient id="aur" cx=".05" cy="0" r=".9"><stop offset="0" stop-color="#c8ff00" stop-opacity=".13"/><stop offset="1" stop-color="#c8ff00" stop-opacity="0"/></radialGradient>
@@ -22,8 +22,8 @@
   <rect x="40" y="96" width="268" height="172" rx="14" fill="url(#tile)" stroke="#30363d"/>
   <rect x="40" y="96" width="44" height="2" fill="#c8ff00"/>
   <text x="62" y="152" class="sans" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#c8ff00">SIH</text>
-  <text x="62" y="184" class="sans" font-size="16" font-weight="700" fill="#fff">National finalist</text>
-  <text x="62" y="214" class="sans" font-size="13.5" fill="#c9d1d9">Smart India Hackathon 2025.</text><text x="62" y="233" class="sans" font-size="13.5" fill="#c9d1d9">Led a five-person team.</text>
+  <text x="62" y="184" class="sans" font-size="16" font-weight="700" fill="#fff">Smart India Hackathon</text>
+  <text x="62" y="214" class="sans" font-size="13.5" fill="#c9d1d9">2025.</text>
 </g><g class="in" style="animation-delay:0.27s">
   <rect x="324" y="96" width="268" height="172" rx="14" fill="url(#tile)" stroke="#30363d"/>
   <rect x="324" y="96" width="44" height="2" fill="#c8ff00"/>
