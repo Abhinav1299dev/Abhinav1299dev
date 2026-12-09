@@ -1,15 +1,14 @@
 <div align="center">
 
-<img src="./media/banner.svg" width="100%" alt="Abhinav Yadav — Software Engineer">
+<a href="https://www.abhinavyadav.com.np"><img src="./media/banner.svg" width="100%" alt="Abhinav Yadav, Software Engineer: AI systems, full-stack platforms and cloud"></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=820&lines=%3E+Designing+AI-native+products+end-to-end;%3E+LLMs+%C2%B7+RAG+%C2%B7+Agentic+Systems;%3E+Scalable+backends+%26+cloud-native+infra;%3E+From+idea+%E2%86%92+architecture+%E2%86%92+production" alt="Typing animation">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=C8FF00&center=true&vCenter=true&width=820&lines=%3E+Designing+AI-native+products+end-to-end;%3E+LLMs+%C2%B7+RAG+%C2%B7+Agentic+Systems;%3E+Scalable+backends+%26+cloud-native+infra;%3E+From+idea+%E2%86%92+architecture+%E2%86%92+production" alt="Designing AI-native products end-to-end">
 
-<br>
-
-<a href="mailto:ay1349443@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00F0FF" alt="Email"></a>
-<a href="https://www.linkedin.com/in/abhinav-yadav-2842a11b8/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn"></a>
-<a href="https://github.com/Abhinav1299dev"><img src="https://img.shields.io/github/followers/Abhinav1299dev?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0D1117&color=7C5CFF" alt="GitHub followers"></a>
-<img src="https://komarev.com/ghpvc/?username=Abhinav1299dev&label=PROFILE+VIEWS&color=7C5CFF&style=for-the-badge&labelColor=0D1117" alt="Profile views">
+<a href="https://www.abhinavyadav.com.np"><img src="https://img.shields.io/badge/Portfolio-abhinavyadav.com.np-C8FF00?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzhGRjAwIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjBNMTIgMmExNSAxNSAwIDAgMSAwIDIwTTEyIDJhMTUgMTUgMCAwIDAgMCAyMCIvPjwvc3ZnPg%3D%3D&labelColor=0A0A0A" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/abhinav-yadav-2842a11b8/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0M4RkYwMCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
+<a href="mailto:ay1349443@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=C8FF00" alt="Email"></a>
+<a href="https://github.com/Abhinav1299dev"><img src="https://img.shields.io/github/followers/Abhinav1299dev?style=for-the-badge&logo=github&logoColor=C8FF00&labelColor=0A0A0A&color=1A1A1A" alt="GitHub followers"></a>
+<img src="https://komarev.com/ghpvc/?username=Abhinav1299dev&label=PROFILE+VIEWS&color=1A1A1A&style=for-the-badge&labelColor=0A0A0A" alt="Profile views">
 
 </div>
 
@@ -18,14 +17,15 @@
 ## `$ whoami`
 
 <div align="center">
-<img src="./media/terminal.svg" width="88%" alt="whoami terminal: Software Engineer — AI systems, full-stack platforms, cloud infra">
+<img src="./media/terminal.svg" width="88%" alt="whoami terminal: Software Engineer, AI systems, full-stack platforms, cloud infra">
 </div>
 
 I'm a **Software Engineer** who builds AI-powered products end-to-end, from the data model and API contracts to the interface and the deploy pipeline. I care about systems that are **Correct, Observable and Built to Scale**, and about turning LLMs into dependable features rather than demos.
 
 - ⚡ **Engineering Focus:** LLM applications, retrieval-augmented generation, agent workflows, and the backend platforms that run them
 - 🏗️ **How I Build:** typed contracts, automated tests, CI/CD, Containerised services, security and compliance from day one
-- 🛰️ **Currently:** Building AI-Driven support and Fintech-Platform Tooling, and Exploring Multi-Agent Orchestration
+- 🛰️ **Currently:** Building explainable AI systems and exploring Multi-Agent Orchestration
+- 🌐 **Portfolio:** [www.abhinavyadav.com.np](https://www.abhinavyadav.com.np)
 
 <img src="./media/divider.svg" width="100%" alt="">
 
@@ -46,16 +46,24 @@ I'm a **Software Engineer** who builds AI-powered products end-to-end, from the 
 <img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,githubactions,git&theme=dark" alt="Cloud and DevOps">
 
 **AI / ML**<br>
-<img src="https://img.shields.io/badge/LLMs-0D1117?style=for-the-badge&logo=openai&logoColor=00F0FF">
-<img src="https://img.shields.io/badge/RAG-0D1117?style=for-the-badge&logo=databricks&logoColor=00F0FF">
-<img src="https://img.shields.io/badge/AI_Agents-0D1117?style=for-the-badge&logo=robotframework&logoColor=00F0FF">
-<img src="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=00F0FF">
-<img src="https://img.shields.io/badge/Gradio-0D1117?style=for-the-badge&logo=gradio&logoColor=00F0FF">
-<img src="https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=00F0FF">
+<img src="https://img.shields.io/badge/LLMs-0A0A0A?style=for-the-badge&logo=openai&logoColor=C8FF00">
+<img src="https://img.shields.io/badge/RAG-0A0A0A?style=for-the-badge&logo=databricks&logoColor=C8FF00">
+<img src="https://img.shields.io/badge/AI_Agents-0A0A0A?style=for-the-badge&logo=robotframework&logoColor=C8FF00">
+<img src="https://img.shields.io/badge/scikit--learn-0A0A0A?style=for-the-badge&logo=scikitlearn&logoColor=C8FF00">
+<img src="https://img.shields.io/badge/Gradio-0A0A0A?style=for-the-badge&logo=gradio&logoColor=C8FF00">
+<img src="https://img.shields.io/badge/Power_BI-0A0A0A?style=for-the-badge&logo=powerbi&logoColor=C8FF00">
 
 </div>
 
 <img src="./media/divider.svg" width="100%" alt="">
+
+## `$ ls ./projects --flagship`
+
+<a href="https://github.com/Abhinav1299dev/insurance-aware-healthcare-navigator"><img src="./media/card-carenavigator.svg" width="100%" alt="Care Navigator: Explainable AI Healthcare Navigation"></a>
+
+<a href="https://github.com/Abhinav1299dev/AyurBot"><img src="./media/card-ayurbot.svg" width="100%" alt="AyurBot: explainable Ayurveda knowledge assistant"></a>
+
+<a href="https://github.com/Abhinav1299dev/CoalSight-AI"><img src="./media/card-coalsight.svg" width="100%" alt="CoalSight AI: coal production prediction"></a>
 
 ## `$ ls ./projects --featured`
 
@@ -63,20 +71,11 @@ I'm a **Software Engineer** who builds AI-powered products end-to-end, from the 
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 [RBP Finivis Support Assistant](https://github.com/Abhinav1299dev/rbp-finivis-support-assistant)
-`Python` `Flask` `OpenAI` `pytest`<br>
-Grounded FAQ Assistant with Rule-Based Escalation (Complaints, Transaction issues, High-Value Transfers), Refusal when the FAQ has no Answer, and Structured JSONL Audit logging,Ground Based Answer
-
-</td>
-<td width="50%" valign="top">
-
 ### ⚡ [Real-Time Orders System](https://github.com/Abhinav1299dev/real-time-orders-system)
 `Node.js` `PostgreSQL` `Socket.IO`<br>
-Event-Driven Order Tracking Using PostgreSQL `LISTEN/NOTIFY` to push live updates to Cients over WebSockets, with no Polling.
+Event-Driven Order Tracking Using PostgreSQL `LISTEN/NOTIFY` to push live updates to Clients over WebSockets, with no Polling.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🧠 [NLP Model Comparison & Explainability](https://github.com/Abhinav1299dev/NLP-Model-Comparison-and-Explainability)
@@ -84,20 +83,13 @@ Event-Driven Order Tracking Using PostgreSQL `LISTEN/NOTIFY` to push live update
 Benchmarks independent NLP models across diverse corpora behind one Gradio interface, with performance analysis and explainability.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎯 InternSetu: AI Internship Platform
 `Node.js` `PostgreSQL` `OpenAI API`<br>
 AI-Powered Matching between Candidates and Internships. 🏅 **Smart India Hackathon 2025 Finalist.**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⛏️ [ML Coal Prediction](https://github.com/Abhinav1299dev/Coal-prediction-ML-project)
-`Python` `Machine Learning`<br>
-Predictive model for Coal-related outcomes at **~89% accuracy and logistic regression and decision tree**.
 
 </td>
 <td width="50%" valign="top">
@@ -114,10 +106,8 @@ Healthcare Data Analysis that turns raw records into actionable Insights for Dat
 <summary><b>More builds</b></summary>
 <br>
 
-- 🏥 **Explainable AI Healthcare Navigation** (`LLMs` · `RAG` · `XAI`): evidence-backed, explainable recommendations,relates insurance policy, user requirements and hospital provider datas simultaneouly.
-- 💬 **AyuGPT** (`LLMs`): AI assistant for healthcare information and guidance related to ayurveda and its all featues.
 - 🌐 **[MERN Stack Project](https://github.com/Abhinav1299dev/MERN-stack-project)** (`MongoDB` · `Express` · `React` · `Node`)
-- 🌍 **IoT Monitoring Systems** (`IoT`·`Embedded`):Weather reporting,Flood monitoring and Fire detection for safety warning and awareness management embedded system
+- 🌍 **IoT Monitoring Systems** (`IoT` · `Embedded`): Weather reporting, Flood monitoring and Fire detection for safety warning and awareness management embedded system
 
 </details>
 
@@ -126,8 +116,8 @@ Healthcare Data Analysis that turns raw records into actionable Insights for Dat
 ## `$ git log --stats`
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Abhinav1299dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=7C5CFF&text_color=C9D6E3&ring_color=00F0FF&rank_icon=github" alt="GitHub stats">
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Abhinav1299dev&hide_border=true&background=0D1117&ring=00F0FF&fire=7C5CFF&currStreakLabel=00F0FF&sideLabels=C9D6E3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=6B7F95&stroke=1F2A3A" alt="GitHub streak">
+<img src="https://raw.githubusercontent.com/Abhinav1299dev/Abhinav1299dev/output/stats.svg" width="100%" alt="GitHub stats: contributions, commits, repos and top languages">
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Abhinav1299dev&hide_border=true&background=0A0A0A&ring=C8FF00&fire=C8FF00&currStreakLabel=C8FF00&sideLabels=D4D4D4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=737373&stroke=262626" alt="GitHub streak">
 </div>
 
 <div align="center">
@@ -155,7 +145,9 @@ Healthcare Data Analysis that turns raw records into actionable Insights for Dat
 
 ### `> Building Intelligent Software that Creates Real-World Impact.`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1500&color=6B7F95&center=true&vCenter=true&width=500&lines=build()+%E2%86%92+learn()+%E2%86%92+ship()+%E2%86%92+repeat()" alt="build → learn → ship → repeat">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1500&color=C8FF00&center=true&vCenter=true&width=500&lines=build()+%E2%86%92+learn()+%E2%86%92+ship()+%E2%86%92+repeat()" alt="build → learn → ship → repeat">
+
+<a href="https://www.abhinavyadav.com.np"><img src="https://img.shields.io/badge/See_the_full_portfolio-%E2%86%92-C8FF00?style=for-the-badge&labelColor=0A0A0A" alt="See the full portfolio"></a>
 
 ⭐ If something here is useful, a Star is always appreciated.
 

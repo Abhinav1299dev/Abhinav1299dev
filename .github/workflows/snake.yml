@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate contribution snake and stats
 
 on:
   schedule:
@@ -14,12 +14,19 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#7c5cff&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
-            dist/snake-dark.svg?palette=github-dark&color_snake=#00f0ff&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+            dist/snake.svg?color_snake=#5c7a00&color_dots=#ebedf0,#e4f5b0,#c3e35a,#8fb300,#5c7a00
+            dist/snake-dark.svg?palette=github-dark&color_snake=#c8ff00&color_dots=#161b22,#2b3a05,#4d6600,#86ad00,#c8ff00
+
+      - name: Render stats card
+        run: python scripts/stats.py "${{ github.repository_owner }}" dist/stats.svg
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
