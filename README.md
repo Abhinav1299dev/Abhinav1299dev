@@ -2,12 +2,12 @@
 
 <a href="https://www.abhinavyadav.com.np"><img src="./media/banner.svg" width="100%" alt="Abhinav Yadav, Software Engineer: AI systems, full-stack platforms and cloud"></a>
 
-<a href="https://www.abhinavyadav.com.np"><img src="https://img.shields.io/badge/Portfolio-abhinavyadav.com.np-238636?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM0ZCOTUwIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjBNMTIgMmExNSAxNSAwIDAgMSAwIDIwTTEyIDJhMTUgMTUgMCAwIDAgMCAyMCIvPjwvc3ZnPg%3D%3D&labelColor=0D1117" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/abhinav-yadav-2842a11b8/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzNGQjk1MCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
-<a href="mailto:ay1349443@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=3FB950" alt="Email"></a>
-<a href="https://github.com/Abhinav1299dev"><img src="https://img.shields.io/github/followers/Abhinav1299dev?style=for-the-badge&logo=github&logoColor=3FB950&labelColor=0D1117&color=21262D" alt="GitHub followers"></a>
+<a href="https://www.abhinavyadav.com.np"><img src="https://img.shields.io/badge/Portfolio-abhinavyadav.com.np-C8FF00?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzhGRjAwIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjBNMTIgMmExNSAxNSAwIDAgMSAwIDIwTTEyIDJhMTUgMTUgMCAwIDAgMCAyMCIvPjwvc3ZnPg%3D%3D&labelColor=0D1117" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/abhinav-yadav-2842a11b8/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0M4RkYwMCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
+<a href="mailto:ay1349443@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=C8FF00" alt="Email"></a>
+<a href="https://github.com/Abhinav1299dev"><img src="https://img.shields.io/github/followers/Abhinav1299dev?style=for-the-badge&logo=github&logoColor=C8FF00&labelColor=0D1117&color=21262D" alt="GitHub followers"></a>
 <br>
-<img src="https://img.shields.io/badge/Open_to-SWE_roles_·_US_·_Europe_·_Remote-238636?style=for-the-badge&labelColor=0D1117" alt="Open to software engineering roles: US, Europe, Remote">
+<img src="https://img.shields.io/badge/Open_to-SWE_roles_·_US_·_Europe_·_Remote-C8FF00?style=for-the-badge&labelColor=0D1117" alt="Open to software engineering roles: US, Europe, Remote">
 
 </div>
 
@@ -51,12 +51,12 @@ I'm a **Software Engineer** who builds AI-powered products end-to-end, from the 
 <img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,githubactions,git&theme=dark" alt="Cloud and DevOps">
 
 **AI / ML**<br>
-<img src="https://img.shields.io/badge/LLMs-0D1117?style=for-the-badge&logo=openai&logoColor=3FB950">
-<img src="https://img.shields.io/badge/RAG-0D1117?style=for-the-badge&logo=databricks&logoColor=3FB950">
-<img src="https://img.shields.io/badge/AI_Agents-0D1117?style=for-the-badge&logo=robotframework&logoColor=3FB950">
-<img src="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=3FB950">
-<img src="https://img.shields.io/badge/Gradio-0D1117?style=for-the-badge&logo=gradio&logoColor=3FB950">
-<img src="https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=3FB950">
+<img src="https://img.shields.io/badge/LLMs-0D1117?style=for-the-badge&logo=openai&logoColor=C8FF00">
+<img src="https://img.shields.io/badge/RAG-0D1117?style=for-the-badge&logo=databricks&logoColor=C8FF00">
+<img src="https://img.shields.io/badge/AI_Agents-0D1117?style=for-the-badge&logo=robotframework&logoColor=C8FF00">
+<img src="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=C8FF00">
+<img src="https://img.shields.io/badge/Gradio-0D1117?style=for-the-badge&logo=gradio&logoColor=C8FF00">
+<img src="https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=C8FF00">
 
 </div>
 
@@ -156,7 +156,7 @@ Healthcare data analysis that turns raw records into actionable insights, with d
 
 <code>build() → learn() → ship() → repeat()</code>
 
-<a href="https://www.abhinavyadav.com.np"><img src="https://img.shields.io/badge/See_the_full_portfolio-%E2%86%92-238636?style=for-the-badge&labelColor=0D1117" alt="See the full portfolio"></a>
+<a href="https://www.abhinavyadav.com.np"><img src="https://img.shields.io/badge/See_the_full_portfolio-%E2%86%92-C8FF00?style=for-the-badge&labelColor=0D1117" alt="See the full portfolio"></a>
 
 ⭐ If something here is useful, a star is always appreciated.
 

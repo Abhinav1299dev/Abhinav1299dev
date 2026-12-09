@@ -32,8 +32,8 @@ cal = json.load(urllib.request.urlopen(req))['data']['user']['contributionsColle
 weeks = cal['weeks']
 total = cal['totalContributions']
 
-LIME = (86, 211, 100)
-LOW = (3, 58, 22)
+LIME = (200, 255, 0)
+LOW = (43, 58, 5)
 BG = '#0d1117'
 MONO = "'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace"
 SANS = "'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif"
@@ -117,17 +117,17 @@ for i, t in enumerate([0.15, 0.4, 0.65, 1.0]):
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{total} GitHub contributions in the last year, drawn as an isometric skyline">
 <defs>
-  <radialGradient id="aur" cx=".55" cy=".55" r=".6"><stop offset="0" stop-color="#3fb950" stop-opacity=".10"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+  <radialGradient id="aur" cx=".55" cy=".55" r=".6"><stop offset="0" stop-color="#c8ff00" stop-opacity=".10"/><stop offset="1" stop-color="#c8ff00" stop-opacity="0"/></radialGradient>
 </defs>
 <style>
   .t{{font-family:{MONO};font-size:12px;letter-spacing:.22em;fill:#8b949e}}
   .m{{font-family:{MONO};font-size:10px;letter-spacing:.12em;fill:#6e7681}}
   .hot{{animation:hot 1.8s ease-in-out infinite}}
-  @keyframes hot{{50%{{fill:#aff5b4}}}}
+  @keyframes hot{{50%{{fill:#f4ffc2}}}}
 </style>
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="20" fill="{BG}" stroke="#30363d"/>
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="20" fill="url(#aur)"/>
-<text x="40" y="50" class="t"><tspan fill="#3fb950">SYS://SKYLINE</tspan>  ·  @{USER.upper()}  ·  LAST 12 MONTHS</text>
+<text x="40" y="50" class="t"><tspan fill="#c8ff00">SYS://SKYLINE</tspan>  ·  @{USER.upper()}  ·  LAST 12 MONTHS</text>
 <text x="40" y="104" font-family="{SANS}" font-size="44" font-weight="800" letter-spacing="-1.5" fill="#e6edf3">{total:,}<tspan font-size="16" font-weight="600" fill="#8b949e" letter-spacing="0">  contributions</tspan></text>
 <text x="40" y="130" class="m">PEAK DAY · {busiest[2]} ON {date.fromisoformat(busiest[3]).strftime('%d %b %Y').upper()}</text>
 {months}
@@ -137,7 +137,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 <text x="{W - 194}" y="50" class="m">LESS</text>
 {legend}
 <text x="{W - 54}" y="50" class="m">MORE</text>
-<g stroke="#3fb950" stroke-opacity=".7" stroke-width="2" fill="none">
+<g stroke="#c8ff00" stroke-opacity=".7" stroke-width="2" fill="none">
   <path d="M12 30V12H30"/><path d="M{W-30} 12H{W-12}V30"/><path d="M12 {H-30}V{H-12}H30"/><path d="M{W-30} {H-12}H{W-12}V{H-30}"/>
 </g>
 </svg>
