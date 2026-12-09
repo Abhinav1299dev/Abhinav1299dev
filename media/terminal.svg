@@ -5,31 +5,31 @@
 </defs>
 <style>
   text{font-family:'JetBrains Mono','SFMono-Regular','Cascadia Code',Consolas,'Courier New',monospace;font-size:15px}
-  .pr{fill:#c8ff00}.key{fill:#c8ff00;fill-opacity:.75}.val{fill:#e6e6e6}.dim{fill:#ffffff40}.ok{fill:#fff}
-  .ln{opacity:0;animation:show .4s ease-out forwards}
+  .pr{fill:#c8ff00}.key{fill:#c8ff00;fill-opacity:.75}.val{fill:#e6edf3}.dim{fill:#6e7681}.ok{fill:#fff}
+  .ln{opacity:0;animation:show .25s ease-out forwards}
   @keyframes show{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
   .cur{fill:#c8ff00;animation:blink 1s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
-  .title{fill:#ffffff66;font-size:12px;letter-spacing:.2em}
+  .title{fill:#8b949e;font-size:12px;letter-spacing:.2em}
 </style>
-<rect x="1" y="1" width="858" height="384" rx="14" fill="#0a0a0a" stroke="#ffffff1f"/>
+<rect x="1" y="1" width="858" height="384" rx="14" fill="#0d1117" stroke="#30363d"/>
 <rect x="1" y="1" width="858" height="384" rx="14" fill="url(#grid)"/>
 <rect x="1" y="1" width="858" height="384" rx="14" fill="url(#g)"/>
-<path d="M1 41H859" stroke="#ffffff14"/>
+<path d="M1 41H859" stroke="#21262d"/>
 <circle cx="26" cy="21" r="5" fill="#ffffff26"/><circle cx="44" cy="21" r="5" fill="#ffffff26"/><circle cx="62" cy="21" r="5" fill="#c8ff00"/>
 <text class="title" x="430" y="25" text-anchor="middle">ABHINAV@DEV · ZSH</text>
 <text class="title" x="834" y="25" text-anchor="end" fill="#c8ff00">LIVE</text>
-<g class="ln" style="animation-delay:0.35s"><text x="30" y="82" xml:space="preserve"><tspan class="pr">abhinav@dev:~$ whoami</tspan></text></g>
-<g class="ln" style="animation-delay:0.85s"><text x="30" y="109" xml:space="preserve"><tspan class="val">Software Engineer — AI systems, full-stack platforms, cloud infra</tspan></text></g>
-<g class="ln" style="animation-delay:1.35s"><text x="30" y="136" xml:space="preserve"><tspan class="pr">abhinav@dev:~$ cat focus.txt</tspan></text></g>
-<g class="ln" style="animation-delay:1.85s"><text x="48" y="163" xml:space="preserve"><tspan class="key">ai       </tspan><tspan class="dim">→ </tspan><tspan class="val">LLMs · RAG pipelines · agentic workflows · evals</tspan></text></g>
-<g class="ln" style="animation-delay:2.35s"><text x="48" y="190" xml:space="preserve"><tspan class="key">backend  </tspan><tspan class="dim">→ </tspan><tspan class="val">Node.js · NestJS · Python · REST/event-driven APIs</tspan></text></g>
-<g class="ln" style="animation-delay:2.85s"><text x="48" y="217" xml:space="preserve"><tspan class="key">frontend </tspan><tspan class="dim">→ </tspan><tspan class="val">React · Next.js · TypeScript · Tailwind</tspan></text></g>
-<g class="ln" style="animation-delay:3.35s"><text x="48" y="244" xml:space="preserve"><tspan class="key">data     </tspan><tspan class="dim">→ </tspan><tspan class="val">PostgreSQL · Prisma · Redis · SQL analytics</tspan></text></g>
-<g class="ln" style="animation-delay:3.85s"><text x="48" y="271" xml:space="preserve"><tspan class="key">infra    </tspan><tspan class="dim">→ </tspan><tspan class="val">Docker · CI/CD · AWS · GCP · Linux</tspan></text></g>
-<g class="ln" style="animation-delay:4.35s"><text x="30" y="298" xml:space="preserve"><tspan class="pr">abhinav@dev:~$ ./status --now</tspan></text></g>
-<g class="ln" style="animation-delay:4.85s"><text x="30" y="325" xml:space="preserve"><tspan class="ok">▶ building AI-powered products that solve real problems</tspan></text></g>
-<g class="ln" style="animation-delay:5.35s"><text x="30" y="352"><tspan class="pr">abhinav@dev:~$ </tspan><tspan class="cur">█</tspan></text></g>
+<g class="ln" style="animation-delay:0.10s"><text x="30" y="82" xml:space="preserve"><tspan class="pr">abhinav@dev:~$ whoami</tspan></text></g>
+<g class="ln" style="animation-delay:0.19s"><text x="30" y="109" xml:space="preserve"><tspan class="val">Software Engineer — AI systems, full-stack platforms, cloud infra</tspan></text></g>
+<g class="ln" style="animation-delay:0.28s"><text x="30" y="136" xml:space="preserve"><tspan class="pr">abhinav@dev:~$ cat focus.txt</tspan></text></g>
+<g class="ln" style="animation-delay:0.37s"><text x="48" y="163" xml:space="preserve"><tspan class="key">ai       </tspan><tspan class="dim">→ </tspan><tspan class="val">LLMs · RAG pipelines · agentic workflows · evals</tspan></text></g>
+<g class="ln" style="animation-delay:0.46s"><text x="48" y="190" xml:space="preserve"><tspan class="key">backend  </tspan><tspan class="dim">→ </tspan><tspan class="val">Node.js · NestJS · Python · REST/event-driven APIs</tspan></text></g>
+<g class="ln" style="animation-delay:0.55s"><text x="48" y="217" xml:space="preserve"><tspan class="key">frontend </tspan><tspan class="dim">→ </tspan><tspan class="val">React · Next.js · TypeScript · Tailwind</tspan></text></g>
+<g class="ln" style="animation-delay:0.64s"><text x="48" y="244" xml:space="preserve"><tspan class="key">data     </tspan><tspan class="dim">→ </tspan><tspan class="val">PostgreSQL · Prisma · Redis · SQL analytics</tspan></text></g>
+<g class="ln" style="animation-delay:0.73s"><text x="48" y="271" xml:space="preserve"><tspan class="key">infra    </tspan><tspan class="dim">→ </tspan><tspan class="val">Docker · CI/CD · AWS · GCP · Linux</tspan></text></g>
+<g class="ln" style="animation-delay:0.82s"><text x="30" y="298" xml:space="preserve"><tspan class="pr">abhinav@dev:~$ ./status --now</tspan></text></g>
+<g class="ln" style="animation-delay:0.91s"><text x="30" y="325" xml:space="preserve"><tspan class="ok">▶ building AI-powered products that solve real problems</tspan></text></g>
+<g class="ln" style="animation-delay:1.00s"><text x="30" y="352"><tspan class="pr">abhinav@dev:~$ </tspan><tspan class="cur">█</tspan></text></g>
 
 <g stroke="#c8ff00" stroke-opacity="0.6" stroke-width="2" fill="none">
   <path d="M8 24V8H24"/><path d="M836 8H852V24"/>

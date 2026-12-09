@@ -51,7 +51,7 @@ stats = [
     (stars, 'stars earned'),
 ]
 
-LIME, BG = '#c8ff00', '#0a0a0a'
+LIME, BG = '#c8ff00', '#0d1117'
 SANS = "'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif"
 MONO = "'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace"
 W, H = 1200, 260
@@ -61,7 +61,7 @@ for i, (v, label) in enumerate(stats):
     x = 40 + i * 130
     cells += f'''<g class="in" style="animation-delay:{.1 + i * .1:.1f}s">
   <text x="{x}" y="128" class="sans" font-size="42" font-weight="800" fill="{LIME if i == 0 else '#fff'}" letter-spacing="-1.5">{v:,}</text>
-  <text x="{x}" y="152" class="mono" font-size="10" fill="#ffffff80" letter-spacing=".12em">{label.upper()}</text>
+  <text x="{x}" y="152" class="mono" font-size="10" fill="#8b949e" letter-spacing=".12em">{label.upper()}</text>
 </g>'''
 
 bar, legend, bx = '', '', 720
@@ -73,7 +73,7 @@ for i, (name, size) in enumerate(top):
     x += w
     ly = 146 + (i // 3) * 24
     lx = bx + (i % 3) * 150
-    legend += f'<circle cx="{lx + 5}" cy="{ly - 4}" r="5" fill="{shades[i]}"/><text x="{lx + 16}" y="{ly}" class="mono" font-size="12" fill="#ffffffcc">{name} <tspan fill="#ffffff66">{100 * size / total:.0f}%</tspan></text>'
+    legend += f'<circle cx="{lx + 5}" cy="{ly - 4}" r="5" fill="{shades[i]}"/><text x="{lx + 16}" y="{ly}" class="mono" font-size="12" fill="#e6edf3">{name} <tspan fill="#8b949e">{100 * size / total:.0f}%</tspan></text>'
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="GitHub stats for {USER}">
 <defs>
@@ -82,23 +82,23 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 </defs>
 <style>
   .mono{{font-family:{MONO}}} .sans{{font-family:{SANS}}}
-  .in{{opacity:0;animation:in .8s cubic-bezier(.22,1,.36,1) forwards}}
+  .in{{}}
   @keyframes in{{from{{opacity:0;transform:translateY(10px)}}to{{opacity:1;transform:none}}}}
   .grow{{transform-box:fill-box;transform-origin:left center;animation:grow 1.2s cubic-bezier(.22,1,.36,1) both}}
   @keyframes grow{{from{{transform:scaleX(0)}}}}
   .blink{{animation:blink 1.6s ease-in-out infinite}} @keyframes blink{{50%{{opacity:.25}}}}
 </style>
-<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="20" fill="{BG}" stroke="#ffffff1f"/>
+<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="20" fill="{BG}" stroke="#30363d"/>
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="20" fill="url(#grid)"/>
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="20" fill="url(#aur)"/>
-<text x="40" y="52" class="mono" font-size="12" fill="{LIME}" letter-spacing=".24em">SYS://TELEMETRY  <tspan fill="#ffffff66">·  @{USER.upper()}</tspan></text>
-<text x="{W-40}" y="52" text-anchor="end" class="mono" font-size="11" fill="#ffffff66" letter-spacing=".2em"><tspan fill="{LIME}" class="blink">●</tspan>  LIVE · AUTO-UPDATED</text>
-<path d="M40 72H{W-40}" stroke="#ffffff14"/>
+<text x="40" y="52" class="mono" font-size="12" fill="{LIME}" letter-spacing=".24em">SYS://TELEMETRY  <tspan fill="#8b949e">·  @{USER.upper()}</tspan></text>
+<text x="{W-40}" y="52" text-anchor="end" class="mono" font-size="11" fill="#8b949e" letter-spacing=".2em"><tspan fill="{LIME}" class="blink">●</tspan>  LIVE · AUTO-UPDATED</text>
+<path d="M40 72H{W-40}" stroke="#21262d"/>
 {cells}
-<text x="{bx}" y="92" class="mono" font-size="10" fill="#ffffff80" letter-spacing=".12em">TOP LANGUAGES · PUBLIC REPOS</text>
+<text x="{bx}" y="92" class="mono" font-size="10" fill="#8b949e" letter-spacing=".12em">TOP LANGUAGES · PUBLIC REPOS</text>
 {bar}
 {legend}
-<path d="M700 96V200" stroke="#ffffff14"/>
+<path d="M700 96V200" stroke="#21262d"/>
 <g stroke="{LIME}" stroke-opacity=".7" stroke-width="2" fill="none">
   <path d="M12 30V12H30"/><path d="M{W-30} 12H{W-12}V30"/><path d="M12 {H-30}V{H-12}H30"/><path d="M{W-30} {H-12}H{W-12}V{H-30}"/>
 </g>
