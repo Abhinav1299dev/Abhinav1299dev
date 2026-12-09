@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="AyurBot: explainable Ayurveda knowledge assistant">
 <defs>
   <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
-  <radialGradient id="aur" cx=".85" cy=".1" r=".75"><stop offset="0" stop-color="#c8ff00" stop-opacity=".16"/><stop offset=".55" stop-color="#c8ff00" stop-opacity=".03"/><stop offset="1" stop-color="#c8ff00" stop-opacity="0"/></radialGradient>
-  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8ff00" stop-opacity=".7"/><stop offset=".35" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".06"/></linearGradient>
+  <radialGradient id="aur" cx=".85" cy=".1" r=".75"><stop offset="0" stop-color="#58a6ff" stop-opacity=".16"/><stop offset=".55" stop-color="#58a6ff" stop-opacity=".03"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity=".7"/><stop offset=".35" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".06"/></linearGradient>
   <clipPath id="clip"><rect x="1" y="1" width="1198" height="398" rx="22"/></clipPath>
 </defs>
 <style>
@@ -22,41 +22,41 @@
   <rect width="1200" height="400" fill="url(#grid)"/>
   <rect width="1200" height="400" fill="url(#aur)"/>
   <text x="1170" y="376" text-anchor="end" class="sans" font-size="150" font-weight="800" fill="none" stroke="#fff" stroke-opacity=".05" letter-spacing="-6">TRACE</text>
-  <rect x="0" y="-60" width="1200" height="60" fill="#c8ff00" opacity=".05"><animate attributeName="y" values="-60;400;-60" dur="10s" repeatCount="indefinite"/></rect>
+  <rect x="0" y="-60" width="1200" height="60" fill="#58a6ff" opacity=".05"><animate attributeName="y" values="-60;400;-60" dur="10s" repeatCount="indefinite"/></rect>
 </g>
 <rect x="1" y="1" width="1198" height="398" rx="22" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
 
-<text x="56" y="70" class="mono" font-size="12" letter-spacing=".24em" fill="#c8ff00">02  ·  TRACEABLE KNOWLEDGE ASSISTANT</text>
+<text x="56" y="70" class="mono" font-size="12" letter-spacing=".24em" fill="#58a6ff">02  ·  TRACEABLE KNOWLEDGE ASSISTANT</text>
 <text x="52" y="136" class="sans" font-size="58" font-weight="800" letter-spacing="-2.5" fill="#fff">AYURBOT</text>
 <text x="56" y="176" class="sans" font-size="17" fill="#c9d1d9">An Ayurveda assistant with no generative model, so every</text><text x="56" y="200" class="sans" font-size="17" fill="#c9d1d9">answer traces back to its sources.</text>
-<text x="56" y="262" class="sans" font-size="30" font-weight="800" fill="#c8ff00" letter-spacing="-1">0</text><text x="56" y="282" class="mono" font-size="10.5" fill="#8b949e" letter-spacing=".14em">GENERATIVE MODELS</text><text x="206" y="262" class="sans" font-size="30" font-weight="800" fill="#c8ff00" letter-spacing="-1">7</text><text x="206" y="282" class="mono" font-size="10.5" fill="#8b949e" letter-spacing=".14em">ENTITY TYPES</text><text x="356" y="262" class="sans" font-size="30" font-weight="800" fill="#c8ff00" letter-spacing="-1">100%</text><text x="356" y="282" class="mono" font-size="10.5" fill="#8b949e" letter-spacing=".14em">OFFLINE</text>
+<text x="56" y="262" class="sans" font-size="30" font-weight="800" fill="#58a6ff" letter-spacing="-1">0</text><text x="56" y="282" class="mono" font-size="10.5" fill="#8b949e" letter-spacing=".14em">GENERATIVE MODELS</text><text x="206" y="262" class="sans" font-size="30" font-weight="800" fill="#58a6ff" letter-spacing="-1">7</text><text x="206" y="282" class="mono" font-size="10.5" fill="#8b949e" letter-spacing=".14em">ENTITY TYPES</text><text x="356" y="262" class="sans" font-size="30" font-weight="800" fill="#58a6ff" letter-spacing="-1">100%</text><text x="356" y="282" class="mono" font-size="10.5" fill="#8b949e" letter-spacing=".14em">OFFLINE</text>
 <rect x="56" y="300" width="66" height="26" rx="13" fill="#ffffff08" stroke="#ffffff26"/><text x="89.0" y="317.5" text-anchor="middle" class="mono" font-size="12" fill="#e6edf3">Python</text><rect x="130" y="300" width="186" height="26" rx="13" fill="#ffffff08" stroke="#ffffff26"/><text x="223.0" y="317.5" text-anchor="middle" class="mono" font-size="12" fill="#e6edf3">Sentence Transformers</text><rect x="324" y="300" width="50" height="26" rx="13" fill="#ffffff08" stroke="#ffffff26"/><text x="349.0" y="317.5" text-anchor="middle" class="mono" font-size="12" fill="#e6edf3">BM25</text><rect x="382" y="300" width="66" height="26" rx="13" fill="#ffffff08" stroke="#ffffff26"/><text x="415.0" y="317.5" text-anchor="middle" class="mono" font-size="12" fill="#e6edf3">Gradio</text><rect x="456" y="300" width="66" height="26" rx="13" fill="#ffffff08" stroke="#ffffff26"/><text x="489.0" y="317.5" text-anchor="middle" class="mono" font-size="12" fill="#e6edf3">pytest</text>
 
 <g transform="translate(700 52)"><rect width="450" height="296" rx="14" fill="#0d1117" stroke="#30363d"/>
 <path d="M0 34H450" stroke="#21262d"/>
-<circle cx="18" cy="17" r="4" fill="#ffffff26"/><circle cx="32" cy="17" r="4" fill="#ffffff26"/><circle cx="46" cy="17" r="4" fill="#c8ff00"/>
+<circle cx="18" cy="17" r="4" fill="#ffffff26"/><circle cx="32" cy="17" r="4" fill="#ffffff26"/><circle cx="46" cy="17" r="4" fill="#58a6ff"/>
 <text x="225.0" y="21" text-anchor="middle" class="mono" font-size="10.5" fill="#8b949e" letter-spacing=".08em">ayurbot · trace / no generative model</text><g class="fade" style="animation-delay:.3s">
 <rect x="14" y="48" width="422" height="36" rx="10" fill="#ffffff08" stroke="#30363d"/>
-<text x="28" y="71" class="mono" font-size="12" fill="#e6edf3">&gt; What is <tspan fill="#c8ff00">Ashwagandha</tspan> used for in <tspan fill="#c8ff00">Vata</tspan>?</text>
+<text x="28" y="71" class="mono" font-size="12" fill="#e6edf3">&gt; What is <tspan fill="#58a6ff">Ashwagandha</tspan> used for in <tspan fill="#58a6ff">Vata</tspan>?</text>
 </g>
-<text x="14" y="108" class="mono" font-size="9.5" fill="#8b949e" letter-spacing=".16em">01 · ENTITIES RECOGNISED</text><g class="fade" style="animation-delay:0.50s"><rect x="14" y="116" width="121" height="24" rx="12" fill="#c8ff00" fill-opacity=".08" stroke="#c8ff00" stroke-opacity=".5"/>
-<text x="25" y="132" class="mono" font-size="10" fill="#c8ff00">HERB <tspan fill="#fff">Ashwagandha</tspan></text></g><g class="fade" style="animation-delay:0.65s"><rect x="143.0" y="116" width="161" height="24" rx="12" fill="#c8ff00" fill-opacity=".08" stroke="#c8ff00" stroke-opacity=".5"/>
-<text x="154.0" y="132" class="mono" font-size="10" fill="#c8ff00">BOTANICAL <tspan fill="#fff">W. somnifera</tspan></text></g><g class="fade" style="animation-delay:0.80s"><rect x="311.6" y="116" width="81" height="24" rx="12" fill="#c8ff00" fill-opacity=".08" stroke="#c8ff00" stroke-opacity=".5"/>
-<text x="322.6" y="132" class="mono" font-size="10" fill="#c8ff00">DOSHA <tspan fill="#fff">Vata</tspan></text></g><text x="14" y="166" class="mono" font-size="9.5" fill="#8b949e" letter-spacing=".16em">02 · SOURCES RETRIEVED · SCORE</text><g class="fade" style="animation-delay:0.90s">
+<text x="14" y="108" class="mono" font-size="9.5" fill="#8b949e" letter-spacing=".16em">01 · ENTITIES RECOGNISED</text><g class="fade" style="animation-delay:0.50s"><rect x="14" y="116" width="121" height="24" rx="12" fill="#58a6ff" fill-opacity=".08" stroke="#58a6ff" stroke-opacity=".5"/>
+<text x="25" y="132" class="mono" font-size="10" fill="#58a6ff">HERB <tspan fill="#fff">Ashwagandha</tspan></text></g><g class="fade" style="animation-delay:0.65s"><rect x="143.0" y="116" width="161" height="24" rx="12" fill="#58a6ff" fill-opacity=".08" stroke="#58a6ff" stroke-opacity=".5"/>
+<text x="154.0" y="132" class="mono" font-size="10" fill="#58a6ff">BOTANICAL <tspan fill="#fff">W. somnifera</tspan></text></g><g class="fade" style="animation-delay:0.80s"><rect x="311.6" y="116" width="81" height="24" rx="12" fill="#58a6ff" fill-opacity=".08" stroke="#58a6ff" stroke-opacity=".5"/>
+<text x="322.6" y="132" class="mono" font-size="10" fill="#58a6ff">DOSHA <tspan fill="#fff">Vata</tspan></text></g><text x="14" y="166" class="mono" font-size="9.5" fill="#8b949e" letter-spacing=".16em">02 · SOURCES RETRIEVED · SCORE</text><g class="fade" style="animation-delay:0.90s">
 <text x="14" y="190" class="mono" font-size="11" fill="#e6edf3">[1] Herb monograph · Ashwagandha</text>
 <rect x="290" y="182" width="110" height="5" rx="2.5" fill="#ffffff14"/>
-<rect class="grow" style="animation-delay:1.10s" x="290" y="182" width="100" height="5" rx="2.5" fill="#c8ff00"/>
-<text x="436" y="190" text-anchor="end" class="mono" font-size="11" fill="#c8ff00">0.91</text></g><g class="fade" style="animation-delay:1.10s">
+<rect class="grow" style="animation-delay:1.10s" x="290" y="182" width="100" height="5" rx="2.5" fill="#58a6ff"/>
+<text x="436" y="190" text-anchor="end" class="mono" font-size="11" fill="#58a6ff">0.91</text></g><g class="fade" style="animation-delay:1.10s">
 <text x="14" y="220" class="mono" font-size="11" fill="#e6edf3">[2] Dosha guide · Vata balance</text>
 <rect x="290" y="212" width="110" height="5" rx="2.5" fill="#ffffff14"/>
-<rect class="grow" style="animation-delay:1.30s" x="290" y="212" width="92" height="5" rx="2.5" fill="#c8ff00"/>
-<text x="436" y="220" text-anchor="end" class="mono" font-size="11" fill="#c8ff00">0.84</text></g><g class="fade" style="animation-delay:1.30s">
+<rect class="grow" style="animation-delay:1.30s" x="290" y="212" width="92" height="5" rx="2.5" fill="#58a6ff"/>
+<text x="436" y="220" text-anchor="end" class="mono" font-size="11" fill="#58a6ff">0.84</text></g><g class="fade" style="animation-delay:1.30s">
 <text x="14" y="250" class="mono" font-size="11" fill="#e6edf3">[3] Classical text excerpt</text>
 <rect x="290" y="242" width="110" height="5" rx="2.5" fill="#ffffff14"/>
-<rect class="grow" style="animation-delay:1.50s" x="290" y="242" width="79" height="5" rx="2.5" fill="#c8ff00"/>
-<text x="436" y="250" text-anchor="end" class="mono" font-size="11" fill="#c8ff00">0.72</text></g><g class="fade" style="animation-delay:1.8s"><rect x="14" y="270" width="8" height="8" rx="4" fill="#c8ff00" class="pulse"/>
+<rect class="grow" style="animation-delay:1.50s" x="290" y="242" width="79" height="5" rx="2.5" fill="#58a6ff"/>
+<text x="436" y="250" text-anchor="end" class="mono" font-size="11" fill="#58a6ff">0.72</text></g><g class="fade" style="animation-delay:1.8s"><rect x="14" y="270" width="8" height="8" rx="4" fill="#58a6ff" class="pulse"/>
 <text x="30" y="278" class="mono" font-size="10" fill="#ffffff8c">offline · no API keys · safety notice attached</text></g></g>
-<g stroke="#c8ff00" stroke-opacity="0.7" stroke-width="2" fill="none">
+<g stroke="#58a6ff" stroke-opacity="0.7" stroke-width="2" fill="none">
   <path d="M12 30V12H30"/><path d="M1170 12H1188V30"/>
   <path d="M12 370V388H30"/><path d="M1170 388H1188V370"/>
 </g>

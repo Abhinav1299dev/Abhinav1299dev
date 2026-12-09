@@ -1,4 +1,4 @@
-name: Generate contribution snake and stats
+name: Generate contribution snake, stats and skyline
 
 on:
   schedule:
@@ -16,8 +16,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Render stats card
-        run: python scripts/stats.py "${{ github.repository_owner }}" dist/stats.svg
+      - name: Render stats card and skyline
+        run: |
+          python scripts/stats.py "${{ github.repository_owner }}" dist/stats.svg
+          python scripts/skyline.py "${{ github.repository_owner }}" dist/skyline.svg
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -25,8 +27,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#5c7a00&color_dots=#ebedf0,#e4f5b0,#c3e35a,#8fb300,#5c7a00
-            dist/snake-dark.svg?palette=github-dark&color_snake=#c8ff00&color_dots=#161b22,#2b3a05,#4d6600,#86ad00,#c8ff00
+            dist/snake.svg?color_snake=#0969da&color_dots=#ebedf0,#cae8ff,#80ccff,#218bff,#0969da
+            dist/snake-dark.svg?palette=github-dark&color_snake=#58a6ff&color_dots=#161b22,#0c2d6b,#1158c7,#388bfd,#79c0ff
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
