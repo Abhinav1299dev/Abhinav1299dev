@@ -9,6 +9,8 @@
 <a href="mailto:ay1349443@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=C8FF00" alt="Email"></a>
 <a href="https://github.com/Abhinav1299dev"><img src="https://img.shields.io/github/followers/Abhinav1299dev?style=for-the-badge&logo=github&logoColor=C8FF00&labelColor=0A0A0A&color=1A1A1A" alt="GitHub followers"></a>
 <img src="https://komarev.com/ghpvc/?username=Abhinav1299dev&label=PROFILE+VIEWS&color=1A1A1A&style=for-the-badge&labelColor=0A0A0A" alt="Profile views">
+<br>
+<img src="https://img.shields.io/badge/Open_to-SWE_roles_·_US_·_Europe_·_Remote-C8FF00?style=for-the-badge&labelColor=0A0A0A" alt="Open to software engineering roles: US, Europe, Remote">
 
 </div>
 
@@ -20,12 +22,18 @@
 <img src="./media/terminal.svg" width="88%" alt="whoami terminal: Software Engineer, AI systems, full-stack platforms, cloud infra">
 </div>
 
-I'm a **Software Engineer** who builds AI-powered products end-to-end, from the data model and API contracts to the interface and the deploy pipeline. I care about systems that are **Correct, Observable and Built to Scale**, and about turning LLMs into dependable features rather than demos.
+I'm a **Software Engineer** who builds AI-powered products end-to-end, from the data model and API contracts to the interface and the deploy pipeline. I care about systems that are **correct, observable and built to scale**, and about turning LLMs into dependable features rather than demos.
 
-- ⚡ **Engineering Focus:** LLM applications, retrieval-augmented generation, agent workflows, and the backend platforms that run them
-- 🏗️ **How I Build:** typed contracts, automated tests, CI/CD, Containerised services, security and compliance from day one
-- 🛰️ **Currently:** Building explainable AI systems and exploring Multi-Agent Orchestration
+- ⚡ **Engineering focus:** LLM applications, retrieval-augmented generation, agent workflows, and the backend platforms that run them
+- 🏗️ **How I build:** typed contracts, automated tests, CI/CD, containerised services, security and compliance from day one
+- 🛰️ **Currently:** building explainable AI systems and exploring multi-agent orchestration
 - 🌐 **Portfolio:** [www.abhinavyadav.com.np](https://www.abhinavyadav.com.np)
+
+<img src="./media/divider.svg" width="100%" alt="">
+
+## `$ cat highlights.log`
+
+<img src="./media/highlights.svg" width="100%" alt="Highlights: Smart India Hackathon 2025 finalist, merit scholarship, research paper under review, 161 tests on capstone. Open to software engineering roles in the US, Europe and remote.">
 
 <img src="./media/divider.svg" width="100%" alt="">
 
@@ -65,6 +73,10 @@ I'm a **Software Engineer** who builds AI-powered products end-to-end, from the 
 
 <a href="https://github.com/Abhinav1299dev/CoalSight-AI"><img src="./media/card-coalsight.svg" width="100%" alt="CoalSight AI: coal production prediction"></a>
 
+## `$ cat principles.md`
+
+<img src="./media/principles.svg" width="100%" alt="Engineering principles: explainable by default, traceable over fluent, LLMs behind a validator, tested before trusted.">
+
 ## `$ ls ./projects --featured`
 
 <table>
@@ -73,7 +85,7 @@ I'm a **Software Engineer** who builds AI-powered products end-to-end, from the 
 
 ### ⚡ [Real-Time Orders System](https://github.com/Abhinav1299dev/real-time-orders-system)
 `Node.js` `PostgreSQL` `Socket.IO`<br>
-Event-Driven Order Tracking Using PostgreSQL `LISTEN/NOTIFY` to push live updates to Clients over WebSockets, with no Polling.
+Event-driven order tracking that uses PostgreSQL `LISTEN/NOTIFY` to push live updates to clients over WebSockets, with no polling.
 
 </td>
 <td width="50%" valign="top">
@@ -89,14 +101,14 @@ Benchmarks independent NLP models across diverse corpora behind one Gradio inter
 
 ### 🎯 InternSetu: AI Internship Platform
 `Node.js` `PostgreSQL` `OpenAI API`<br>
-AI-Powered Matching between Candidates and Internships. 🏅 **Smart India Hackathon 2025 Finalist.**
+AI-powered matching between candidates and internships. 🏅 **Smart India Hackathon 2025 finalist.**
 
 </td>
 <td width="50%" valign="top">
 
 ### 📊 [Pharma Insights](https://github.com/Abhinav1299dev/Pharma-Insights)
 `Python` `SQL` `Analytics`<br>
-Healthcare Data Analysis that turns raw records into actionable Insights for Data Engineering and Data Visualizations.
+Healthcare data analysis that turns raw records into actionable insights, with data engineering and visualisations.
 
 </td>
 </tr>
@@ -107,7 +119,7 @@ Healthcare Data Analysis that turns raw records into actionable Insights for Dat
 <br>
 
 - 🌐 **[MERN Stack Project](https://github.com/Abhinav1299dev/MERN-stack-project)** (`MongoDB` · `Express` · `React` · `Node`)
-- 🌍 **IoT Monitoring Systems** (`IoT` · `Embedded`): Weather reporting, Flood monitoring and Fire detection for safety warning and awareness management embedded system
+- 🌍 **IoT Monitoring Systems** (`IoT` · `Embedded`): embedded systems for weather reporting, flood monitoring and fire detection, with safety warnings and alerts
 
 </details>
 
@@ -143,12 +155,12 @@ Healthcare Data Analysis that turns raw records into actionable Insights for Dat
 
 <div align="center">
 
-### `> Building Intelligent Software that Creates Real-World Impact.`
+### `> Building intelligent software that creates real-world impact.`
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1500&color=C8FF00&center=true&vCenter=true&width=500&lines=build()+%E2%86%92+learn()+%E2%86%92+ship()+%E2%86%92+repeat()" alt="build → learn → ship → repeat">
 
 <a href="https://www.abhinavyadav.com.np"><img src="https://img.shields.io/badge/See_the_full_portfolio-%E2%86%92-C8FF00?style=for-the-badge&labelColor=0A0A0A" alt="See the full portfolio"></a>
 
-⭐ If something here is useful, a Star is always appreciated.
+⭐ If something here is useful, a star is always appreciated.
 
 </div>
