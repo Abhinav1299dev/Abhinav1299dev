@@ -6,7 +6,7 @@
 <a href="https://www.linkedin.com/in/abhinav-yadav-2842a11b8/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0M4RkYwMCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
 <a href="mailto:ay1349443@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=C8FF00" alt="Email"></a>
 <a href="https://github.com/Abhinav1299dev"><img src="https://img.shields.io/github/followers/Abhinav1299dev?style=for-the-badge&logo=github&logoColor=C8FF00&labelColor=0D1117&color=21262D" alt="GitHub followers"></a>
-<img src="https://komarev.com/ghpvc/?username=Abhinav1299dev&label=PROFILE+VIEWS&color=C8FF00&style=for-the-badge&labelColor=0D1117" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=Abhinav1299dev&label=PROFILE+VIEWS&color=21262D&style=for-the-badge&labelColor=0D1117" alt="Profile views">
 <br>
 <img src="https://img.shields.io/badge/Open_to-SWE_roles_·_US_·_Europe_·_Remote-C8FF00?style=for-the-badge&labelColor=0D1117" alt="Open to software engineering roles: US, Europe, Remote">
 
