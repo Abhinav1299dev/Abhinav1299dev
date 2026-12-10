@@ -37,10 +37,6 @@ I'm a **Software Engineer** who builds AI-powered products end-to-end, from the 
 
 ## `$ ls ./stack`
 
-<details>
-<summary><b>Languages · Frontend · Backend & Data · Cloud & DevOps · AI / ML</b></summary>
-<br>
-
 <div align="center">
 
 **Languages**<br>
@@ -64,8 +60,6 @@ I'm a **Software Engineer** who builds AI-powered products end-to-end, from the 
 <img src="https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=C8FF00">
 
 </div>
-
-</details>
 
 <img src="./media/divider.svg" width="100%" alt="">
 
@@ -136,15 +130,16 @@ Healthcare data analysis that turns raw records into actionable insights, with d
 <img src="https://raw.githubusercontent.com/Abhinav1299dev/Abhinav1299dev/output/skyline.svg" width="100%" alt="Last 12 months of contributions as an isometric lime skyline">
 </div>
 
-<img src="https://raw.githubusercontent.com/Abhinav1299dev/Abhinav1299dev/output/vitals.svg" width="100%" alt="Contribution vitals: commit rhythm as a heart-monitor trace with streaks">
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhinav1299dev/Abhinav1299dev/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Abhinav1299dev/Abhinav1299dev/output/snake.svg" width="96%" alt="Snake eating the contribution graph">
+</picture>
+</div>
 
 <img src="./media/divider.svg" width="100%" alt="">
 
 ## `$ cat roadmap.md`
-
-<details>
-<summary><b>What I'm learning next</b></summary>
-<br>
 
 | Track | Next |
 |---|---|
@@ -153,8 +148,6 @@ Healthcare data analysis that turns raw records into actionable insights, with d
 | ☁️ **Platform** | Kubernetes, IaC with Terraform, cost-aware cloud architecture |
 | 🏗️ **Architecture** | Distributed systems, event-driven design, multi-tenant SaaS |
 | 🌍 **Open source** | Contributing to AI and developer-tooling projects |
-
-</details>
 
 <img src="./media/divider.svg" width="100%" alt="">
 
