@@ -51,7 +51,7 @@ stats = [
     (stars, 'stars earned'),
 ]
 
-LIME, BG = '#c8ff00', '#0d1117'
+LIME, BG = '#00f0ff', '#0d1117'
 SANS = "'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif"
 MONO = "'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace"
 W, H = 1200, 260
@@ -65,7 +65,7 @@ for i, (v, label) in enumerate(stats):
 </g>'''
 
 bar, legend, bx = '', '', 720
-shades = [LIME, '#a3cc00', '#7a9900', '#526600', '#2e3a00']
+shades = [LIME, '#7c5cff', '#00a8b5', '#5a45b8', '#1f6f78']
 x = bx
 for i, (name, size) in enumerate(top):
     w = 440 * size / sum(s for _, s in top)
