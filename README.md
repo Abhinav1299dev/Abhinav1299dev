@@ -97,9 +97,9 @@ AI-Powered Matching between Candidates and Internships. 🏅 **Smart India Hacka
 <tr>
 <td width="50%" valign="top">
 
-### ⛏️ [ML Coal Prediction](https://github.com/Abhinav1299dev/Coal-prediction-ML-project)
-`Python` `Machine Learning`<br>
-Predictive model for Coal-related outcomes with **~89% accuracy** using logistic regression and decision trees.
+### ⛏️ [CoalSight AI](https://github.com/Abhinav1299dev/CoalSight-AI)
+`Python` `scikit-learn` `Streamlit`<br>
+Predicts annual output for 459 Indian coal mines with a random-forest pipeline; **29% lower error** than a median baseline, served in a tested Streamlit app.
 
 </td>
 <td width="50%" valign="top">
