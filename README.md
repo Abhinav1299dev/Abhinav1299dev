@@ -116,8 +116,8 @@ Healthcare Data Analysis that turns raw records into actionable Insights for Dat
 <summary><b>More builds</b></summary>
 <br>
 
-- 💬 **[AyurBot](https://github.com/Abhinav1299dev/AyurBot)** (`LLMs` · `RAG`): explainable assistant for Ayurveda knowledge and guidance.
-- 🌐 **[MERN Stack Project](https://github.com/Abhinav1299dev/MERN-stack-project)** (`MongoDB` · `Express` · `React` · `Node`)
+- 💬 **[AyurBot](https://github.com/Abhinav1299dev/AyurBot)** (`NLP` · `Retrieval` · `Explainable AI`): Ayurveda knowledge assistant with no generative model, so every answer traces back to its source.
+- 🌐 **[Workouts API](https://github.com/Abhinav1299dev/MERN-stack-project)** (`Node.js` · `Express` · `MongoDB`): REST API with input validation, tests and CI.
 - 🌍 **IoT Monitoring Systems** (`IoT` · `Embedded`): weather reporting, flood monitoring and fire detection for early safety warnings.
 
 </details>
