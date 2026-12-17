@@ -132,10 +132,7 @@ Healthcare Data Analysis that turns raw records into actionable Insights for Dat
 </div>
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhinav1299dev/Abhinav1299dev/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Abhinav1299dev/Abhinav1299dev/output/snake.svg" width="96%" alt="Snake eating the contribution graph">
-</picture>
+<img src="https://raw.githubusercontent.com/Abhinav1299dev/Abhinav1299dev/output/space-shooter.gif" width="96%" alt="A spaceship shooting down my GitHub contribution graph">
 </div>
 
 <img src="./media/divider.svg" width="100%" alt="">
