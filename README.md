@@ -99,7 +99,7 @@ AI-Powered Matching between Candidates and Internships. 🏅 **Smart India Hacka
 
 ### ⛏️ [CoalSight AI](https://github.com/Abhinav1299dev/CoalSight-AI)
 `Python` `scikit-learn` `Streamlit`<br>
-Predicts annual output for 459 Indian coal mines with a random-forest pipeline; **29% lower error** than a median baseline, served in a tested Streamlit app.
+Predicts annual output for 459 Indian coal mines with a random-forest pipeline; **about 17% lower average error** than a median baseline across five folds, served in a tested Streamlit app.
 
 </td>
 <td width="50%" valign="top">
