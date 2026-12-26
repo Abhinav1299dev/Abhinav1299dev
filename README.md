@@ -104,9 +104,9 @@ Predicts annual output for 459 Indian coal mines with a random-forest pipeline; 
 </td>
 <td width="50%" valign="top">
 
-### 📊 [Pharma Insights](https://github.com/Abhinav1299dev/Pharma-Insights)
-`Python` `SQL` `Analytics`<br>
-Healthcare Data Analysis that turns raw records into actionable Insights for Data Engineering and Data Visualizations.
+### 💬 [AyurBot](https://github.com/Abhinav1299dev/AyurBot)
+`Python` `NLP` `Retrieval`<br>
+Ayurveda knowledge assistant with no generative model, so every answer traces back to its source.
 
 </td>
 </tr>
@@ -116,7 +116,6 @@ Healthcare Data Analysis that turns raw records into actionable Insights for Dat
 <summary><b>More builds</b></summary>
 <br>
 
-- 💬 **[AyurBot](https://github.com/Abhinav1299dev/AyurBot)** (`NLP` · `Retrieval` · `Explainable AI`): Ayurveda knowledge assistant with no generative model, so every answer traces back to its source.
 - 🌐 **[Workouts API](https://github.com/Abhinav1299dev/MERN-stack-project)** (`Node.js` · `Express` · `MongoDB`): REST API with input validation, tests and CI.
 - 🌍 **IoT Monitoring Systems** (`IoT` · `Embedded`): weather reporting, flood monitoring and fire detection for early safety warnings.
 
