@@ -88,9 +88,9 @@ Benchmarks independent NLP models across diverse corpora behind one Gradio inter
 </td>
 <td width="50%" valign="top">
 
-### 🎯 InternSetu: AI Internship Platform
-`Node.js` `PostgreSQL` `OpenAI API`<br>
-AI-Powered Matching between Candidates and Internships. 🏅 **Smart India Hackathon 2025.**
+### 🎯 [InternHub: Internships with College Approval](https://github.com/Abhinav1299dev/InternHub)
+`React` `Express` `PostgreSQL`<br>
+Takes an internship from search to a signed No Objection Certificate, with a match score that explains itself. Tested against a real PostgreSQL database. 🏅 **Began at Smart India Hackathon 2025.**
 
 </td>
 </tr>
